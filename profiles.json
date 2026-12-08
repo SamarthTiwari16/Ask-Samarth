@@ -1,0 +1,46 @@
+{
+  "name": "Samarth Tiwari",
+  "education": "Vellore Institute of Technology Sep 2023 – May 2027 B.Tech in Computer Science and Engineering (Cloud Computing and Automation)",
+  "cgpa": 8.66,
+  "skills": [
+    "Python",
+    "Java",
+    "SQL",
+    "LLMs",
+    "RAG",
+    "LangChain",
+    "Embeddings",
+    "Vector Databases (Pinecone)",
+    "AI Agents",
+    "MCP",
+    "AWS (Bedrock, Lambda, S3, DynamoDB, API Gateway, IAM)",
+    "FastAPI",
+    "Spring Boot",
+    "REST APIs",
+    "MySQL",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Postman",
+    "CI/CD"
+  ],
+  "projects": [
+    "Market Mind - RAG-powered Indian Stock Market Intelligence (May 2026 – July 2026)",
+    "Sahayak AI - AI-Powered Classroom Assistant for Indian Middle Schools (Sept 2025 – Jan 2026)",
+    "Driver Drowsiness Detection - Real-Time Road-Safety AI System (Feb 2026 – March 2026)"
+  ],
+  "experience": [],
+  "achievements": [
+    "Winner – Nebula Nexus Hackathon 2025, MIT Jaipur",
+    "LeetCode: Solved 300+ problems, including SQL 50 study plan, covering DSA and SQL"
+  ],
+  "certifications": [
+    "AWS Certified Cloud Practitioner - June 2026 (Score: 1000/1000)"
+  ],
+  "social_links": [
+    "LinkedIn",
+    "GitHub",
+    "Portfolio",
+    "Leetcode Profile"
+  ]
+}

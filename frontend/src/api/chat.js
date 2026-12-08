@@ -1,12 +1,4 @@
-/**
- * Step 5 placeholder streamer.
- *
- * TODO (Step 6): Replace the simulated word-by-word stream below with a real
- * fetch() POST request to your FastAPI backend ("http://127.0.0.1:8000/chat")
- * and read the response stream using response.body.getReader() + TextDecoder.
- */
-
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://ask-samarth.onrender.com";
 
 export async function streamChatResponse(messages, { onChunk, signal }) {
   const response = await fetch(`${API_BASE}/chat`, {
